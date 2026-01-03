@@ -1,0 +1,2 @@
+- [x] Remove the fake data setInterval block from the script in marketprices.html
+- [x] Add the new IoT fetch script at the bottom of the HTML, before </body>
